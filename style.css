@@ -1,0 +1,40 @@
+h1{
+    margin:0;
+}
+section{
+    border: 3px black solid;
+}
+.search{
+    height: 100%;
+}
+#headerSection{
+    display: flex;
+    justify-content: space-around;
+    height: 30px;
+    width: 100%;
+    background-color: rgba(19, 25, 33, 255);
+    
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+#navHolder{
+    display: flex;
+
+}
+
+#navSection ul{
+    width: 60%;
+    display: inline-flex;
+    list-style: none;
+    justify-content: space-between;
+    height: 20px;
+
+}
+#besideNav{
+    width: 40%;
+    height: 20px;
+
+}
