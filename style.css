@@ -1,3 +1,6 @@
+*{
+    box-sizing: border-box;
+}
 h1{
     margin:0;
 }
@@ -26,12 +29,21 @@ a{
 }
 
 #navSection ul{
-    width: 60%;
+    width: 100%;
     display: inline-flex;
     list-style: none;
-    justify-content: space-between;
+    justify-content: space-around;
     height: 20px;
+    padding: 0;
 
+}
+.sectionOf3{
+display: flex;
+flex-wrap:wrap;
+}
+.sectionOf3 section{
+    width:50%;
+    height:50px
 }
 #besideNav{
     width: 40%;
